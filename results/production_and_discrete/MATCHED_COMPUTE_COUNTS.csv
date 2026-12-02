@@ -1,0 +1,5 @@
+﻿method_id,episodes,H1_completion,nominal_max_full_scores_per_group,candidate_search_scope,full_candidate_evaluations,budget_limited_groups,budget_exhausted_groups,prefix_hard_checks,graph_pairs,local_edge_tests,pibt_nodes,pibt_fallback,projection_branch_tests,propagation_rejections,policies_called,groups_repaired,projection_fallbacks,exhaustion_fraction,pibt_group_fallback_fraction,projection_group_fallback_fraction,concurrency_lane,selector_p95_per_episode_mean
+BUDGET_INDEPENDENT_H2,48,0.4791666666666667,8,same pools and eight full scores,194617,53433,0,0,191723,0,0,0,0,1471,76624,53433,0,0.0,,0.0,parallel,3.6823454166666667
+BUDGET_JOINT_H2,48,0.6373106060606061,8,same pools and eight full scores,437528,63622,240,0,212996,0,0,0,0,219,86880,63622,0,0.0037722800289208135,,0.0,parallel,4.7328284375
+BUDGET_SHIELD_H2,48,0.6600378787878788,8,same pools and eight full scores,444012,69999,3916,0,244007,0,0,0,0,4524,97078,69999,0,0.055943656337947685,,0.0,parallel,4.0733628125
+PIBT-Matched,48,0.6041666666666666,,same one-step pools,0,0,0,0,224228,233611,169973,1755,0,0,94994,60517,0,,0.029000115669977032,0.0,parallel,1.5670549999999999

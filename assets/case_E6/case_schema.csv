@@ -1,0 +1,26 @@
+﻿file,delimiter,column,rows,missing,timestamp_role
+Customer_Order.csv,;,codCustomer,122370,0,no release timestamp
+Customer_Order.csv,;,orderNumber,122370,0,no release timestamp
+Customer_Order.csv,;,orderToCollect,122370,0,no release timestamp
+Customer_Order.csv,;,Reference,122370,0,no release timestamp
+Customer_Order.csv,;,Size (US),122370,16,no release timestamp
+Customer_Order.csv,;,quantity (units),122370,0,no release timestamp
+Customer_Order.csv,;,creationDate,122370,0,WMS order creation only
+Customer_Order.csv,;,waveNumber,122370,0,no release timestamp
+Customer_Order.csv,;,operator,122370,0,no release timestamp
+Picking_Wave.csv,;,waveNumber,215192,0,no release timestamp
+Picking_Wave.csv,;,reference,215192,0,no release timestamp
+Picking_Wave.csv,;,Size (US),215192,0,no release timestamp
+Picking_Wave.csv,;,quantityToPick (units),215192,0,no release timestamp
+Picking_Wave.csv,;,locations,215192,0,no release timestamp
+Picking_Wave.csv,;,operator,215192,0,no release timestamp
+Storage_Location.csv,",",originalLocation,2292,0,no release timestamp
+Storage_Location.csv,",",position,2292,0,no release timestamp
+Storage_Location.csv,",",x,2292,0,no release timestamp
+Storage_Location.csv,",",y,2292,0,no release timestamp
+Storage_Location.csv,",",z,2292,0,no release timestamp
+Support_Points_Navigation.csv,;,points_specified,44,0,no release timestamp
+Support_Points_Navigation.csv,;,labels,44,0,no release timestamp
+Product.csv,;,Reference,208,0,no release timestamp
+Product.csv,;,ABCCOD,208,0,no release timestamp
+Product.csv,;,Sector,208,0,no release timestamp

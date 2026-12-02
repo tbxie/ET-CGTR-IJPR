@@ -1,0 +1,10 @@
+﻿stage,input_rows,retained_rows,join_key,group_count,repeated_key_rows,rule,retained_fraction
+order key + date,122370,122354,"waveNumber, trimmed Reference, decimal shoe size",112431,9923,do not expand order rows into picks,0.9998692489989377
+storage positions,2292,2292,trimmed originalLocation,2292,0,"duplicated storage identifiers excluded, position string and x/y/z must agree",1.0
+wave to WMS and Z1 layout,215192,24269,"wave, SKU, decimal size then storage ID",12552,102215,"duplicate pick rows are retained as quantities, aggregate to one simulated transport per date/wave/location",0.11277835607271645
+wave disposition,215192,24269,,,,ELIGIBLE,0.11277835607271645
+wave disposition,215192,20132,,,,MISSING_OR_DUPLICATE_STORAGE_ID,0.09355366370497044
+wave disposition,215192,62696,,,,NON_GROUND_STORAGE_LEVEL,0.2913491207851593
+wave disposition,215192,65678,,,,NO_VALID_WMS_WAVE_SKU_SIZE_KEY,0.3052065132532808
+wave disposition,215192,42417,,,,OUTSIDE_VALIDATED_BELT_OR_HANDOFF_UNREACHABLE,0.197112346183873
+independent day blocks,12552,864,,72,,"24 fixed R1 dates, earliest 12 eligible new DEV, latest 36 lineage-disjoint later CONFIRM",0.06883365200764818

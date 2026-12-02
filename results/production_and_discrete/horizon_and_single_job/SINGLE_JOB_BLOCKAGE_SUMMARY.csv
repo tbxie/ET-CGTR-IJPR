@@ -1,0 +1,7 @@
+window,method_id,measured,jobs_complete,loaded_outstanding,outbound_outstanding,all_operations_complete,idle_agv_on_loaded_target,idle_agv_held_loaded_target_since_pickup,terminal_absorbing,terminal_timeout
+H1,M2,56,0,56,50,50,50,50,34,22
+H1,M9-Native,56,0,56,50,50,50,50,34,22
+H2,M2,56,0,56,50,50,50,50,34,22
+H2,M9-Native,56,0,56,50,50,50,50,34,22
+2H2,M2,56,0,56,50,50,50,50,34,22
+2H2,M9-Native,56,0,56,50,50,50,50,34,22

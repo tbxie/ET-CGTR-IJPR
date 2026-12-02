@@ -1,0 +1,16 @@
+{
+  "navigation_flags": 44,
+  "maximum_control_point_error_svg_pt": 7.419362191320313e-08,
+  "annotated_IO_support": "CC-08",
+  "source_render_racks_z1": 846,
+  "rack_csv_to_svg_match": 846,
+  "valid_local_racks": 204,
+  "mapped_handoffs": 204,
+  "candidate_grid_cells": 2666,
+  "reachable_cells": 1210,
+  "square_actor_map_size": 62,
+  "distinct_staging_for_4_and_8": 8,
+  "maximum_handoff_shortest_steps": 52,
+  "diagonal_checks": "both cardinal corner cells must be in depot component",
+  "geographic_distance_label": "relative published coordinate units / grid steps; no physical time or clearance conversion"
+}

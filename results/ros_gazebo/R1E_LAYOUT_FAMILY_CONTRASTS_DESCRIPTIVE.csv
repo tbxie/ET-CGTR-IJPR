@@ -1,0 +1,13 @@
+﻿contrast,stratum,registered_pairs,measured_pairs,tested_CFC,reference_CFC,difference_pp
+C-D,bottleneck,64,46,11,1,21.73913043478261
+C-D,passing_pocket,64,55,22,12,18.181818181818183
+C-D,four_way,64,62,57,49,12.903225806451612
+C-B,bottleneck,64,43,10,4,13.953488372093023
+C-B,passing_pocket,64,57,23,15,14.035087719298245
+C-B,four_way,64,58,53,53,0.0
+C-A,bottleneck,64,41,11,0,26.829268292682926
+C-A,passing_pocket,64,57,23,0,40.35087719298246
+C-A,four_way,64,62,57,37,32.25806451612903
+B-A,bottleneck,64,49,5,0,10.204081632653061
+B-A,passing_pocket,64,55,14,0,25.454545454545453
+B-A,four_way,64,60,54,35,31.666666666666668

@@ -1,0 +1,258 @@
+﻿kind,label,source_x,source_y,source_z,svg_x,svg_y,error_svg_pt,label_error_svg_pt,anchor,source_file,grid_row,grid_col,grid_x,grid_y,offset_source_units,steps_to_depot
+navigation_support,LC-01,66.0,-29.0,1.0,343.852941,1266.48,2.2737367544323206e-13,4.677419269683014e-07,1,Layout_Z1.0.svg,,,,,,
+navigation_support,LC-02,66.0,61.0,1.0,343.852941,1201.68,0.0,4.677419269683014e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,LC-03,66.0,151.0,1.0,343.852941,1136.88,0.0,4.677419269683014e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,LC-04,66.0,241.0,1.0,343.852941,1072.08,2.2737367544323206e-13,4.677419269683014e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,LC-05,66.0,331.0,1.0,343.852941,1007.28,1.1368683772161603e-13,4.677419269683014e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,LC-06,66.0,421.0,1.0,343.852941,942.48,0.0,4.677419269683014e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,LC-07,66.0,511.0,1.0,343.852941,877.68,1.1368683772161603e-13,4.677419269683014e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,LC-08,66.0,631.0,1.0,343.852941,791.28,0.0,4.677419269683014e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,LC-09,66.0,751.0,1.0,343.852941,704.88,0.0,4.677419269683014e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,LC-10,66.0,841.0,1.0,343.852941,640.08,1.1368683772161603e-13,4.677419269683014e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,LC-11,66.0,931.0,1.0,343.852941,575.28,0.0,4.677419269683014e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,LC-12,66.0,1021.0,1.0,343.852941,510.48,1.1368683772161603e-13,4.677419269683014e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,LC-13,66.0,1111.0,1.0,343.852941,445.68,5.684341886080802e-14,4.677419269683014e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,LC-14,66.0,1201.0,1.0,343.852941,380.88,1.1368683772161603e-13,4.677419269683014e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,LC-15,66.0,1291.0,1.0,343.852941,316.08,5.684341886080802e-14,4.677419269683014e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,LC-16,66.0,1381.0,1.0,343.852941,251.28,1.4210854715202004e-13,4.677419269683014e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,LC-17,66.0,1471.0,1.0,343.852941,186.48,1.9895196601282805e-13,4.677419269683014e-07,1,Layout_Z1.0.svg,,,,,,
+navigation_support,CC-17,403.0,1471.0,1.0,1173.467647,186.48,7.419362191312147e-08,4.677419838117203e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,CC-16,403.0,1381.0,1.0,1173.467647,251.28,7.419362191299082e-08,4.677419838117203e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,CC-15,403.0,1291.0,1.0,1173.467647,316.08,7.41936219128765e-08,4.677419838117203e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,CC-14,403.0,1201.0,1.0,1173.467647,380.88,7.419362191294182e-08,4.677419838117203e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,CC-13,403.0,1111.0,1.0,1173.467647,445.68,7.41936219128765e-08,4.677419838117203e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,CC-12,403.0,1021.0,1.0,1173.467647,510.48,7.419362191294182e-08,4.677419838117203e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,CC-11,403.0,931.0,1.0,1173.467647,575.28,7.419362191285472e-08,4.677419838117203e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,CC-10,403.0,841.0,1.0,1173.467647,640.08,7.419362191294182e-08,4.677419838117203e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,CC-09,403.0,751.0,1.0,1173.467647,704.88,7.419362191285472e-08,4.677419838117203e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,CC-08,403.0,631.0,1.0,1173.467647,791.28,7.419362191285472e-08,4.677419838117203e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,CC-07,403.0,511.0,1.0,1173.467647,877.68,7.419362191294182e-08,4.677419838117203e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,CC-06,403.0,421.0,1.0,1173.467647,942.48,7.419362191285472e-08,4.677419838117203e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,CC-05,403.0,331.0,1.0,1173.467647,1007.28,7.419362191294182e-08,4.677419838117203e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,CC-04,403.0,241.0,1.0,1173.467647,1072.08,7.419362191320313e-08,4.677419838117203e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,CC-03,403.0,151.0,1.0,1173.467647,1136.88,7.419362191285472e-08,4.677419838117203e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,CC-02,403.0,61,1.0,1173.467647,1201.68,7.419362191285472e-08,4.677419838117203e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,CC-01,403.0,-29,1.0,1173.467647,1266.48,7.419362191320313e-08,4.677419838117203e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,RC-17,686.0,1471.0,1.0,1870.147059,186.48,1.9895196601282805e-13,5.322578999766847e-07,1,Layout_Z1.0.svg,,,,,,
+navigation_support,RC-16,686.0,1381.0,1.0,1870.147059,251.28,1.4210854715202004e-13,5.322578999766847e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,RC-15,686.0,1291.0,1.0,1870.147059,316.08,5.684341886080802e-14,5.322578999766847e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,RC-14,686.0,1201.0,1.0,1870.147059,380.88,1.1368683772161603e-13,5.322578999766847e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,RC-13,686.0,1111.0,1.0,1870.147059,445.68,5.684341886080802e-14,5.322578999766847e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,RC-12,686.0,1021.0,1.0,1870.147059,510.48,1.1368683772161603e-13,5.322578999766847e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,RC-11,686.0,931.0,1.0,1870.147059,575.28,0.0,5.322578999766847e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,RC-10,686.0,841.0,1.0,1870.147059,640.08,1.1368683772161603e-13,5.322578999766847e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,RC-09,686.0,751.0,1.0,1870.147059,704.88,0.0,5.322578999766847e-07,0,Layout_Z1.0.svg,,,,,,
+navigation_support,RC-08,686.0,631.0,1.0,1870.147059,791.28,0.0,5.322578999766847e-07,0,Layout_Z1.0.svg,,,,,,
+publisher_teal_IO_marker,CC-08,403.0,631.0,1,1173.467647,791.28,0.0,,,Layout_Z1.0.svg,,,,,,
+staff_to_AGV_handoff_assumption,F-14-11,368.0,450.0,1.0,1087.305882348387,921.6,,,,Storage_Location.csv; Layout_Z1.0.svg,3,32,393.0,451.0,25.019992006393608,18
+staff_to_AGV_handoff_assumption,F-14-12,352.0,450.0,1.0,1047.9176470451612,921.6,,,,Storage_Location.csv; Layout_Z1.0.svg,0,28,353.0,421.0,29.017236257093817,25
+staff_to_AGV_handoff_assumption,F-14-13,336.0,450.0,1.0,1008.5294117419355,921.6,,,,Storage_Location.csv; Layout_Z1.0.svg,0,26,333.0,421.0,29.154759474226502,27
+staff_to_AGV_handoff_assumption,F-16-11,318.0,450.0,1.0,964.2176470258064,921.6,,,,Storage_Location.csv; Layout_Z1.0.svg,0,25,323.0,421.0,29.427877939124322,28
+staff_to_AGV_handoff_assumption,F-16-12,302.0,450.0,1.0,924.8294117225806,921.6,,,,Storage_Location.csv; Layout_Z1.0.svg,0,23,303.0,421.0,29.017236257093817,30
+staff_to_AGV_handoff_assumption,F-16-13,286.0,450.0,1.0,885.4411764193549,921.6,,,,Storage_Location.csv; Layout_Z1.0.svg,0,21,283.0,421.0,29.154759474226502,32
+staff_to_AGV_handoff_assumption,F-18-11,268.0,450.0,1.0,841.1294117032257,921.6,,,,Storage_Location.csv; Layout_Z1.0.svg,0,20,273.0,421.0,29.427877939124322,33
+staff_to_AGV_handoff_assumption,F-18-12,252.0,450.0,1.0,801.7411764,921.6,,,,Storage_Location.csv; Layout_Z1.0.svg,0,18,253.0,421.0,29.017236257093817,35
+staff_to_AGV_handoff_assumption,F-18-13,236.0,450.0,1.0,762.3529410967742,921.6,,,,Storage_Location.csv; Layout_Z1.0.svg,0,16,233.0,421.0,29.154759474226502,37
+staff_to_AGV_handoff_assumption,F-20-11,218.0,450.0,1.0,718.0411763806452,921.6,,,,Storage_Location.csv; Layout_Z1.0.svg,0,15,223.0,421.0,29.427877939124322,38
+staff_to_AGV_handoff_assumption,F-20-12,202.0,450.0,1.0,678.6529410774194,921.6,,,,Storage_Location.csv; Layout_Z1.0.svg,0,13,203.0,421.0,29.017236257093817,40
+staff_to_AGV_handoff_assumption,F-20-13,186.0,450.0,1.0,639.2647057741935,921.6,,,,Storage_Location.csv; Layout_Z1.0.svg,0,11,183.0,421.0,29.154759474226502,42
+staff_to_AGV_handoff_assumption,F-22-11,168.0,450.0,1.0,594.9529410580645,921.6,,,,Storage_Location.csv; Layout_Z1.0.svg,0,10,173.0,421.0,29.427877939124322,43
+staff_to_AGV_handoff_assumption,F-22-12,152.0,450.0,1.0,555.5647057548388,921.6,,,,Storage_Location.csv; Layout_Z1.0.svg,0,8,153.0,421.0,29.017236257093817,45
+staff_to_AGV_handoff_assumption,F-22-13,136.0,450.0,1.0,516.1764704516129,921.6,,,,Storage_Location.csv; Layout_Z1.0.svg,0,6,133.0,421.0,29.154759474226502,47
+staff_to_AGV_handoff_assumption,F-24-11,118.0,450.0,1.0,471.8647057354839,921.6,,,,Storage_Location.csv; Layout_Z1.0.svg,0,5,123.0,421.0,29.427877939124322,48
+staff_to_AGV_handoff_assumption,F-24-12,102.0,450.0,1.0,432.47647043225805,921.6,,,,Storage_Location.csv; Layout_Z1.0.svg,0,3,103.0,421.0,29.017236257093817,50
+staff_to_AGV_handoff_assumption,F-24-13,86.0,450.0,1.0,393.0882351290322,921.6,,,,Storage_Location.csv; Layout_Z1.0.svg,0,1,83.0,421.0,29.154759474226502,52
+staff_to_AGV_handoff_assumption,G-13-11,368.0,482.0,1.0,1087.305882348387,898.5600000000001,,,,Storage_Location.csv; Layout_Z1.0.svg,6,32,393.0,481.0,25.019992006393608,15
+staff_to_AGV_handoff_assumption,G-13-12,352.0,482.0,1.0,1047.9176470451612,898.5600000000001,,,,Storage_Location.csv; Layout_Z1.0.svg,9,28,353.0,511.0,29.017236257093817,16
+staff_to_AGV_handoff_assumption,G-13-13,336.0,482.0,1.0,1008.5294117419355,898.5600000000001,,,,Storage_Location.csv; Layout_Z1.0.svg,9,26,333.0,511.0,29.154759474226502,18
+staff_to_AGV_handoff_assumption,G-15-11,318.0,482.0,1.0,964.2176470258064,898.5600000000001,,,,Storage_Location.csv; Layout_Z1.0.svg,9,25,323.0,511.0,29.427877939124322,19
+staff_to_AGV_handoff_assumption,G-15-12,302.0,482.0,1.0,924.8294117225806,898.5600000000001,,,,Storage_Location.csv; Layout_Z1.0.svg,9,23,303.0,511.0,29.017236257093817,21
+staff_to_AGV_handoff_assumption,G-15-13,286.0,482.0,1.0,885.4411764193549,898.5600000000001,,,,Storage_Location.csv; Layout_Z1.0.svg,9,21,283.0,511.0,29.154759474226502,23
+staff_to_AGV_handoff_assumption,G-17-11,268.0,482.0,1.0,841.1294117032257,898.5600000000001,,,,Storage_Location.csv; Layout_Z1.0.svg,9,20,273.0,511.0,29.427877939124322,24
+staff_to_AGV_handoff_assumption,G-17-12,252.0,482.0,1.0,801.7411764,898.5600000000001,,,,Storage_Location.csv; Layout_Z1.0.svg,9,18,253.0,511.0,29.017236257093817,26
+staff_to_AGV_handoff_assumption,G-17-13,236.0,482.0,1.0,762.3529410967742,898.5600000000001,,,,Storage_Location.csv; Layout_Z1.0.svg,9,16,233.0,511.0,29.154759474226502,28
+staff_to_AGV_handoff_assumption,G-19-11,218.0,482.0,1.0,718.0411763806452,898.5600000000001,,,,Storage_Location.csv; Layout_Z1.0.svg,9,15,223.0,511.0,29.427877939124322,29
+staff_to_AGV_handoff_assumption,G-19-12,202.0,482.0,1.0,678.6529410774194,898.5600000000001,,,,Storage_Location.csv; Layout_Z1.0.svg,9,13,203.0,511.0,29.017236257093817,31
+staff_to_AGV_handoff_assumption,G-19-13,186.0,482.0,1.0,639.2647057741935,898.5600000000001,,,,Storage_Location.csv; Layout_Z1.0.svg,9,11,183.0,511.0,29.154759474226502,33
+staff_to_AGV_handoff_assumption,G-21-11,168.0,482.0,1.0,594.9529410580645,898.5600000000001,,,,Storage_Location.csv; Layout_Z1.0.svg,9,10,173.0,511.0,29.427877939124322,34
+staff_to_AGV_handoff_assumption,G-21-12,152.0,482.0,1.0,555.5647057548388,898.5600000000001,,,,Storage_Location.csv; Layout_Z1.0.svg,9,8,153.0,511.0,29.017236257093817,36
+staff_to_AGV_handoff_assumption,G-21-13,136.0,482.0,1.0,516.1764704516129,898.5600000000001,,,,Storage_Location.csv; Layout_Z1.0.svg,9,6,133.0,511.0,29.154759474226502,38
+staff_to_AGV_handoff_assumption,G-23-11,118.0,482.0,1.0,471.8647057354839,898.5600000000001,,,,Storage_Location.csv; Layout_Z1.0.svg,9,5,123.0,511.0,29.427877939124322,39
+staff_to_AGV_handoff_assumption,G-23-12,102.0,482.0,1.0,432.47647043225805,898.5600000000001,,,,Storage_Location.csv; Layout_Z1.0.svg,9,3,103.0,511.0,29.017236257093817,41
+staff_to_AGV_handoff_assumption,G-23-13,86.0,482.0,1.0,393.0882351290322,898.5600000000001,,,,Storage_Location.csv; Layout_Z1.0.svg,9,1,83.0,511.0,29.154759474226502,43
+staff_to_AGV_handoff_assumption,H-02-11,666.0,688.0,1.0,1820.9117648709678,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,24,59,663.0,661.0,27.16615541441225,26
+staff_to_AGV_handoff_assumption,H-02-12,650.0,688.0,1.0,1781.523529567742,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,24,58,653.0,661.0,27.16615541441225,25
+staff_to_AGV_handoff_assumption,H-02-13,634.0,688.0,1.0,1742.135294264516,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,24,56,633.0,661.0,27.018512172212592,23
+staff_to_AGV_handoff_assumption,H-04-11,616.0,688.0,1.0,1697.8235295483871,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,24,54,613.0,661.0,27.16615541441225,21
+staff_to_AGV_handoff_assumption,H-04-12,600.0,688.0,1.0,1658.4352942451612,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,24,53,603.0,661.0,27.16615541441225,20
+staff_to_AGV_handoff_assumption,H-04-13,584.0,688.0,1.0,1619.0470589419353,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,24,51,583.0,661.0,27.018512172212592,18
+staff_to_AGV_handoff_assumption,H-06-11,566.0,688.0,1.0,1574.7352942258065,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,24,49,563.0,661.0,27.16615541441225,16
+staff_to_AGV_handoff_assumption,H-06-12,550.0,688.0,1.0,1535.3470589225806,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,24,48,553.0,661.0,27.16615541441225,15
+staff_to_AGV_handoff_assumption,H-06-13,534.0,688.0,1.0,1495.958823619355,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,24,46,533.0,661.0,27.018512172212592,13
+staff_to_AGV_handoff_assumption,H-08-11,516.0,688.0,1.0,1451.6470589032258,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,24,44,513.0,661.0,27.16615541441225,11
+staff_to_AGV_handoff_assumption,H-08-12,500.0,688.0,1.0,1412.2588236,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,24,43,503.0,661.0,27.16615541441225,10
+staff_to_AGV_handoff_assumption,H-08-13,484.0,688.0,1.0,1372.8705882967743,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,24,41,483.0,661.0,27.018512172212592,8
+staff_to_AGV_handoff_assumption,H-10-11,466.0,688.0,1.0,1328.5588235806451,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,24,39,463.0,661.0,27.16615541441225,6
+staff_to_AGV_handoff_assumption,H-10-12,450.0,688.0,1.0,1289.1705882774193,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,24,38,453.0,661.0,27.16615541441225,5
+staff_to_AGV_handoff_assumption,H-10-13,434.0,688.0,1.0,1249.7823529741936,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,27,34,413.0,691.0,21.213203435596427,6
+staff_to_AGV_handoff_assumption,H-14-11,368.0,540.0,1.0,1087.305882348387,856.8,,,,Storage_Location.csv; Layout_Z1.0.svg,12,32,393.0,541.0,25.019992006393608,9
+staff_to_AGV_handoff_assumption,H-14-12,352.0,540.0,1.0,1047.9176470451612,856.8,,,,Storage_Location.csv; Layout_Z1.0.svg,9,28,353.0,511.0,29.017236257093817,16
+staff_to_AGV_handoff_assumption,H-14-13,336.0,540.0,1.0,1008.5294117419355,856.8,,,,Storage_Location.csv; Layout_Z1.0.svg,9,26,333.0,511.0,29.154759474226502,18
+staff_to_AGV_handoff_assumption,H-16-11,318.0,540.0,1.0,964.2176470258064,856.8,,,,Storage_Location.csv; Layout_Z1.0.svg,9,25,323.0,511.0,29.427877939124322,19
+staff_to_AGV_handoff_assumption,H-16-12,302.0,540.0,1.0,924.8294117225806,856.8,,,,Storage_Location.csv; Layout_Z1.0.svg,9,23,303.0,511.0,29.017236257093817,21
+staff_to_AGV_handoff_assumption,H-16-13,286.0,540.0,1.0,885.4411764193549,856.8,,,,Storage_Location.csv; Layout_Z1.0.svg,9,21,283.0,511.0,29.154759474226502,23
+staff_to_AGV_handoff_assumption,H-18-11,268.0,540.0,1.0,841.1294117032257,856.8,,,,Storage_Location.csv; Layout_Z1.0.svg,9,20,273.0,511.0,29.427877939124322,24
+staff_to_AGV_handoff_assumption,H-18-12,252.0,540.0,1.0,801.7411764,856.8,,,,Storage_Location.csv; Layout_Z1.0.svg,9,18,253.0,511.0,29.017236257093817,26
+staff_to_AGV_handoff_assumption,H-18-13,236.0,540.0,1.0,762.3529410967742,856.8,,,,Storage_Location.csv; Layout_Z1.0.svg,9,16,233.0,511.0,29.154759474226502,28
+staff_to_AGV_handoff_assumption,H-20-11,218.0,540.0,1.0,718.0411763806452,856.8,,,,Storage_Location.csv; Layout_Z1.0.svg,9,15,223.0,511.0,29.427877939124322,29
+staff_to_AGV_handoff_assumption,H-20-12,202.0,540.0,1.0,678.6529410774194,856.8,,,,Storage_Location.csv; Layout_Z1.0.svg,9,13,203.0,511.0,29.017236257093817,31
+staff_to_AGV_handoff_assumption,H-20-13,186.0,540.0,1.0,639.2647057741935,856.8,,,,Storage_Location.csv; Layout_Z1.0.svg,9,11,183.0,511.0,29.154759474226502,33
+staff_to_AGV_handoff_assumption,H-22-11,168.0,540.0,1.0,594.9529410580645,856.8,,,,Storage_Location.csv; Layout_Z1.0.svg,9,10,173.0,511.0,29.427877939124322,34
+staff_to_AGV_handoff_assumption,H-22-12,152.0,540.0,1.0,555.5647057548388,856.8,,,,Storage_Location.csv; Layout_Z1.0.svg,9,8,153.0,511.0,29.017236257093817,36
+staff_to_AGV_handoff_assumption,H-22-13,136.0,540.0,1.0,516.1764704516129,856.8,,,,Storage_Location.csv; Layout_Z1.0.svg,9,6,133.0,511.0,29.154759474226502,38
+staff_to_AGV_handoff_assumption,H-24-11,118.0,540.0,1.0,471.8647057354839,856.8,,,,Storage_Location.csv; Layout_Z1.0.svg,9,5,123.0,511.0,29.427877939124322,39
+staff_to_AGV_handoff_assumption,H-24-12,102.0,540.0,1.0,432.47647043225805,856.8,,,,Storage_Location.csv; Layout_Z1.0.svg,9,3,103.0,511.0,29.017236257093817,41
+staff_to_AGV_handoff_assumption,H-24-13,86.0,540.0,1.0,393.0882351290322,856.8,,,,Storage_Location.csv; Layout_Z1.0.svg,9,1,83.0,511.0,29.154759474226502,43
+staff_to_AGV_handoff_assumption,I-01-11,666.0,720.0,1.0,1820.9117648709678,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,33,59,663.0,751.0,31.144823004794873,37
+staff_to_AGV_handoff_assumption,I-01-12,650.0,720.0,1.0,1781.523529567742,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,33,58,653.0,751.0,31.144823004794873,36
+staff_to_AGV_handoff_assumption,I-01-13,634.0,720.0,1.0,1742.135294264516,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,33,56,633.0,751.0,31.016124838541646,34
+staff_to_AGV_handoff_assumption,I-02-11,666.0,778.0,1.0,1820.9117648709678,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,33,59,663.0,751.0,27.16615541441225,37
+staff_to_AGV_handoff_assumption,I-02-12,650.0,778.0,1.0,1781.523529567742,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,33,58,653.0,751.0,27.16615541441225,36
+staff_to_AGV_handoff_assumption,I-02-13,634.0,778.0,1.0,1742.135294264516,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,33,56,633.0,751.0,27.018512172212592,34
+staff_to_AGV_handoff_assumption,I-03-11,616.0,720.0,1.0,1697.8235295483871,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,33,54,613.0,751.0,31.144823004794873,32
+staff_to_AGV_handoff_assumption,I-03-12,600.0,720.0,1.0,1658.4352942451612,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,33,53,603.0,751.0,31.144823004794873,31
+staff_to_AGV_handoff_assumption,I-03-13,584.0,720.0,1.0,1619.0470589419353,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,33,51,583.0,751.0,31.016124838541646,29
+staff_to_AGV_handoff_assumption,I-04-11,616.0,778.0,1.0,1697.8235295483871,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,33,54,613.0,751.0,27.16615541441225,32
+staff_to_AGV_handoff_assumption,I-04-12,600.0,778.0,1.0,1658.4352942451612,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,33,53,603.0,751.0,27.16615541441225,31
+staff_to_AGV_handoff_assumption,I-04-13,584.0,778.0,1.0,1619.0470589419353,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,33,51,583.0,751.0,27.018512172212592,29
+staff_to_AGV_handoff_assumption,I-05-11,566.0,720.0,1.0,1574.7352942258065,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,33,49,563.0,751.0,31.144823004794873,27
+staff_to_AGV_handoff_assumption,I-05-12,550.0,720.0,1.0,1535.3470589225806,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,33,48,553.0,751.0,31.144823004794873,26
+staff_to_AGV_handoff_assumption,I-05-13,534.0,720.0,1.0,1495.958823619355,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,33,46,533.0,751.0,31.016124838541646,24
+staff_to_AGV_handoff_assumption,I-06-11,566.0,778.0,1.0,1574.7352942258065,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,33,49,563.0,751.0,27.16615541441225,27
+staff_to_AGV_handoff_assumption,I-06-12,550.0,778.0,1.0,1535.3470589225806,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,33,48,553.0,751.0,27.16615541441225,26
+staff_to_AGV_handoff_assumption,I-06-13,534.0,778.0,1.0,1495.958823619355,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,33,46,533.0,751.0,27.018512172212592,24
+staff_to_AGV_handoff_assumption,I-07-11,516.0,720.0,1.0,1451.6470589032258,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,33,44,513.0,751.0,31.144823004794873,22
+staff_to_AGV_handoff_assumption,I-07-12,500.0,720.0,1.0,1412.2588236,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,33,43,503.0,751.0,31.144823004794873,21
+staff_to_AGV_handoff_assumption,I-07-13,484.0,720.0,1.0,1372.8705882967743,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,33,41,483.0,751.0,31.016124838541646,19
+staff_to_AGV_handoff_assumption,I-08-11,516.0,778.0,1.0,1451.6470589032258,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,33,44,513.0,751.0,27.16615541441225,22
+staff_to_AGV_handoff_assumption,I-08-12,500.0,778.0,1.0,1412.2588236,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,33,43,503.0,751.0,27.16615541441225,21
+staff_to_AGV_handoff_assumption,I-08-13,484.0,778.0,1.0,1372.8705882967743,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,33,41,483.0,751.0,27.018512172212592,19
+staff_to_AGV_handoff_assumption,I-09-11,466.0,720.0,1.0,1328.5588235806451,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,33,39,463.0,751.0,31.144823004794873,17
+staff_to_AGV_handoff_assumption,I-09-12,450.0,720.0,1.0,1289.1705882774193,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,33,38,453.0,751.0,31.144823004794873,16
+staff_to_AGV_handoff_assumption,I-09-13,434.0,720.0,1.0,1249.7823529741936,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,30,34,413.0,721.0,21.02379604162864,9
+staff_to_AGV_handoff_assumption,I-10-11,466.0,778.0,1.0,1328.5588235806451,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,33,39,463.0,751.0,27.16615541441225,17
+staff_to_AGV_handoff_assumption,I-10-12,450.0,778.0,1.0,1289.1705882774193,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,33,38,453.0,751.0,27.16615541441225,16
+staff_to_AGV_handoff_assumption,I-10-13,434.0,778.0,1.0,1249.7823529741936,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,36,34,413.0,781.0,21.213203435596427,15
+staff_to_AGV_handoff_assumption,I-13-11,368.0,572.0,1.0,1087.305882348387,833.76,,,,Storage_Location.csv; Layout_Z1.0.svg,15,32,393.0,571.0,25.019992006393608,6
+staff_to_AGV_handoff_assumption,I-13-12,352.0,572.0,1.0,1047.9176470451612,833.76,,,,Storage_Location.csv; Layout_Z1.0.svg,18,28,353.0,601.0,29.017236257093817,5
+staff_to_AGV_handoff_assumption,I-13-13,336.0,572.0,1.0,1008.5294117419355,833.76,,,,Storage_Location.csv; Layout_Z1.0.svg,18,26,333.0,601.0,29.154759474226502,7
+staff_to_AGV_handoff_assumption,I-14-11,368.0,688.0,1.0,1087.305882348387,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,27,32,393.0,691.0,25.179356624028344,6
+staff_to_AGV_handoff_assumption,I-14-12,352.0,688.0,1.0,1047.9176470451612,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,24,28,353.0,661.0,27.018512172212592,5
+staff_to_AGV_handoff_assumption,I-14-13,336.0,688.0,1.0,1008.5294117419355,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,24,26,333.0,661.0,27.16615541441225,7
+staff_to_AGV_handoff_assumption,I-15-11,318.0,572.0,1.0,964.2176470258064,833.76,,,,Storage_Location.csv; Layout_Z1.0.svg,18,25,323.0,601.0,29.427877939124322,8
+staff_to_AGV_handoff_assumption,I-15-12,302.0,572.0,1.0,924.8294117225806,833.76,,,,Storage_Location.csv; Layout_Z1.0.svg,18,23,303.0,601.0,29.017236257093817,10
+staff_to_AGV_handoff_assumption,I-15-13,286.0,572.0,1.0,885.4411764193549,833.76,,,,Storage_Location.csv; Layout_Z1.0.svg,18,21,283.0,601.0,29.154759474226502,12
+staff_to_AGV_handoff_assumption,I-16-11,318.0,688.0,1.0,964.2176470258064,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,24,25,323.0,661.0,27.459060435491963,8
+staff_to_AGV_handoff_assumption,I-16-12,302.0,688.0,1.0,924.8294117225806,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,24,23,303.0,661.0,27.018512172212592,10
+staff_to_AGV_handoff_assumption,I-16-13,286.0,688.0,1.0,885.4411764193549,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,24,21,283.0,661.0,27.16615541441225,12
+staff_to_AGV_handoff_assumption,I-17-11,268.0,572.0,1.0,841.1294117032257,833.76,,,,Storage_Location.csv; Layout_Z1.0.svg,18,20,273.0,601.0,29.427877939124322,13
+staff_to_AGV_handoff_assumption,I-17-12,252.0,572.0,1.0,801.7411764,833.76,,,,Storage_Location.csv; Layout_Z1.0.svg,18,18,253.0,601.0,29.017236257093817,15
+staff_to_AGV_handoff_assumption,I-17-13,236.0,572.0,1.0,762.3529410967742,833.76,,,,Storage_Location.csv; Layout_Z1.0.svg,18,16,233.0,601.0,29.154759474226502,17
+staff_to_AGV_handoff_assumption,I-18-11,268.0,688.0,1.0,841.1294117032257,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,24,20,273.0,661.0,27.459060435491963,13
+staff_to_AGV_handoff_assumption,I-18-12,252.0,688.0,1.0,801.7411764,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,24,18,253.0,661.0,27.018512172212592,15
+staff_to_AGV_handoff_assumption,I-18-13,236.0,688.0,1.0,762.3529410967742,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,24,16,233.0,661.0,27.16615541441225,17
+staff_to_AGV_handoff_assumption,I-19-11,218.0,572.0,1.0,718.0411763806452,833.76,,,,Storage_Location.csv; Layout_Z1.0.svg,18,15,223.0,601.0,29.427877939124322,18
+staff_to_AGV_handoff_assumption,I-19-12,202.0,572.0,1.0,678.6529410774194,833.76,,,,Storage_Location.csv; Layout_Z1.0.svg,18,13,203.0,601.0,29.017236257093817,20
+staff_to_AGV_handoff_assumption,I-19-13,186.0,572.0,1.0,639.2647057741935,833.76,,,,Storage_Location.csv; Layout_Z1.0.svg,18,11,183.0,601.0,29.154759474226502,22
+staff_to_AGV_handoff_assumption,I-20-11,218.0,688.0,1.0,718.0411763806452,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,24,15,223.0,661.0,27.459060435491963,18
+staff_to_AGV_handoff_assumption,I-20-12,202.0,688.0,1.0,678.6529410774194,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,24,13,203.0,661.0,27.018512172212592,20
+staff_to_AGV_handoff_assumption,I-20-13,186.0,688.0,1.0,639.2647057741935,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,24,11,183.0,661.0,27.16615541441225,22
+staff_to_AGV_handoff_assumption,I-21-11,168.0,572.0,1.0,594.9529410580645,833.76,,,,Storage_Location.csv; Layout_Z1.0.svg,18,10,173.0,601.0,29.427877939124322,23
+staff_to_AGV_handoff_assumption,I-21-12,152.0,572.0,1.0,555.5647057548388,833.76,,,,Storage_Location.csv; Layout_Z1.0.svg,18,8,153.0,601.0,29.017236257093817,25
+staff_to_AGV_handoff_assumption,I-21-13,136.0,572.0,1.0,516.1764704516129,833.76,,,,Storage_Location.csv; Layout_Z1.0.svg,18,6,133.0,601.0,29.154759474226502,27
+staff_to_AGV_handoff_assumption,I-22-11,168.0,688.0,1.0,594.9529410580645,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,24,10,173.0,661.0,27.459060435491963,23
+staff_to_AGV_handoff_assumption,I-22-12,152.0,688.0,1.0,555.5647057548388,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,24,8,153.0,661.0,27.018512172212592,25
+staff_to_AGV_handoff_assumption,I-22-13,136.0,688.0,1.0,516.1764704516129,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,24,6,133.0,661.0,27.16615541441225,27
+staff_to_AGV_handoff_assumption,I-23-11,118.0,572.0,1.0,471.8647057354839,833.76,,,,Storage_Location.csv; Layout_Z1.0.svg,18,5,123.0,601.0,29.427877939124322,28
+staff_to_AGV_handoff_assumption,I-23-12,102.0,572.0,1.0,432.47647043225805,833.76,,,,Storage_Location.csv; Layout_Z1.0.svg,18,3,103.0,601.0,29.017236257093817,30
+staff_to_AGV_handoff_assumption,I-23-13,86.0,572.0,1.0,393.0882351290322,833.76,,,,Storage_Location.csv; Layout_Z1.0.svg,18,1,83.0,601.0,29.154759474226502,32
+staff_to_AGV_handoff_assumption,I-24-11,118.0,688.0,1.0,471.8647057354839,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,24,5,123.0,661.0,27.459060435491963,28
+staff_to_AGV_handoff_assumption,I-24-12,102.0,688.0,1.0,432.47647043225805,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,24,3,103.0,661.0,27.018512172212592,30
+staff_to_AGV_handoff_assumption,I-24-13,86.0,688.0,1.0,393.0882351290322,750.24,,,,Storage_Location.csv; Layout_Z1.0.svg,24,1,83.0,661.0,27.16615541441225,32
+staff_to_AGV_handoff_assumption,J-01-11,666.0,810.0,1.0,1820.9117648709678,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,42,59,663.0,841.0,31.144823004794873,46
+staff_to_AGV_handoff_assumption,J-01-12,650.0,810.0,1.0,1781.523529567742,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,42,58,653.0,841.0,31.144823004794873,45
+staff_to_AGV_handoff_assumption,J-01-13,634.0,810.0,1.0,1742.135294264516,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,42,56,633.0,841.0,31.016124838541646,43
+staff_to_AGV_handoff_assumption,J-03-11,616.0,810.0,1.0,1697.8235295483871,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,42,54,613.0,841.0,31.144823004794873,41
+staff_to_AGV_handoff_assumption,J-03-12,600.0,810.0,1.0,1658.4352942451612,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,42,53,603.0,841.0,31.144823004794873,40
+staff_to_AGV_handoff_assumption,J-03-13,584.0,810.0,1.0,1619.0470589419353,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,42,51,583.0,841.0,31.016124838541646,38
+staff_to_AGV_handoff_assumption,J-05-11,566.0,810.0,1.0,1574.7352942258065,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,42,49,563.0,841.0,31.144823004794873,36
+staff_to_AGV_handoff_assumption,J-05-12,550.0,810.0,1.0,1535.3470589225806,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,42,48,553.0,841.0,31.144823004794873,35
+staff_to_AGV_handoff_assumption,J-05-13,534.0,810.0,1.0,1495.958823619355,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,42,46,533.0,841.0,31.016124838541646,33
+staff_to_AGV_handoff_assumption,J-07-11,516.0,810.0,1.0,1451.6470589032258,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,42,44,513.0,841.0,31.144823004794873,31
+staff_to_AGV_handoff_assumption,J-07-12,500.0,810.0,1.0,1412.2588236,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,42,43,503.0,841.0,31.144823004794873,30
+staff_to_AGV_handoff_assumption,J-07-13,484.0,810.0,1.0,1372.8705882967743,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,42,41,483.0,841.0,31.016124838541646,28
+staff_to_AGV_handoff_assumption,J-09-11,466.0,810.0,1.0,1328.5588235806451,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,42,39,463.0,841.0,31.144823004794873,26
+staff_to_AGV_handoff_assumption,J-09-12,450.0,810.0,1.0,1289.1705882774193,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,42,38,453.0,841.0,31.144823004794873,25
+staff_to_AGV_handoff_assumption,J-09-13,434.0,810.0,1.0,1249.7823529741936,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,39,34,413.0,811.0,21.02379604162864,18
+staff_to_AGV_handoff_assumption,J-13-11,368.0,720.0,1.0,1087.305882348387,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,30,32,393.0,721.0,25.019992006393608,9
+staff_to_AGV_handoff_assumption,J-13-12,352.0,720.0,1.0,1047.9176470451612,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,33,28,353.0,751.0,31.016124838541646,16
+staff_to_AGV_handoff_assumption,J-13-13,336.0,720.0,1.0,1008.5294117419355,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,33,26,333.0,751.0,31.144823004794873,18
+staff_to_AGV_handoff_assumption,J-14-11,368.0,778.0,1.0,1087.305882348387,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,36,32,393.0,781.0,25.179356624028344,15
+staff_to_AGV_handoff_assumption,J-14-12,352.0,778.0,1.0,1047.9176470451612,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,33,28,353.0,751.0,27.018512172212592,16
+staff_to_AGV_handoff_assumption,J-14-13,336.0,778.0,1.0,1008.5294117419355,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,33,26,333.0,751.0,27.16615541441225,18
+staff_to_AGV_handoff_assumption,J-15-11,318.0,720.0,1.0,964.2176470258064,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,33,25,323.0,751.0,31.400636936215164,19
+staff_to_AGV_handoff_assumption,J-15-12,302.0,720.0,1.0,924.8294117225806,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,33,23,303.0,751.0,31.016124838541646,21
+staff_to_AGV_handoff_assumption,J-15-13,286.0,720.0,1.0,885.4411764193549,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,33,21,283.0,751.0,31.144823004794873,23
+staff_to_AGV_handoff_assumption,J-16-11,318.0,778.0,1.0,964.2176470258064,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,33,25,323.0,751.0,27.459060435491963,19
+staff_to_AGV_handoff_assumption,J-16-12,302.0,778.0,1.0,924.8294117225806,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,33,23,303.0,751.0,27.018512172212592,21
+staff_to_AGV_handoff_assumption,J-16-13,286.0,778.0,1.0,885.4411764193549,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,33,21,283.0,751.0,27.16615541441225,23
+staff_to_AGV_handoff_assumption,J-17-11,268.0,720.0,1.0,841.1294117032257,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,33,20,273.0,751.0,31.400636936215164,24
+staff_to_AGV_handoff_assumption,J-17-12,252.0,720.0,1.0,801.7411764,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,33,18,253.0,751.0,31.016124838541646,26
+staff_to_AGV_handoff_assumption,J-17-13,236.0,720.0,1.0,762.3529410967742,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,33,16,233.0,751.0,31.144823004794873,28
+staff_to_AGV_handoff_assumption,J-18-11,268.0,778.0,1.0,841.1294117032257,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,33,20,273.0,751.0,27.459060435491963,24
+staff_to_AGV_handoff_assumption,J-18-12,252.0,778.0,1.0,801.7411764,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,33,18,253.0,751.0,27.018512172212592,26
+staff_to_AGV_handoff_assumption,J-18-13,236.0,778.0,1.0,762.3529410967742,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,33,16,233.0,751.0,27.16615541441225,28
+staff_to_AGV_handoff_assumption,J-19-11,218.0,720.0,1.0,718.0411763806452,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,33,15,223.0,751.0,31.400636936215164,29
+staff_to_AGV_handoff_assumption,J-19-12,202.0,720.0,1.0,678.6529410774194,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,33,13,203.0,751.0,31.016124838541646,31
+staff_to_AGV_handoff_assumption,J-19-13,186.0,720.0,1.0,639.2647057741935,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,33,11,183.0,751.0,31.144823004794873,33
+staff_to_AGV_handoff_assumption,J-20-11,218.0,778.0,1.0,718.0411763806452,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,33,15,223.0,751.0,27.459060435491963,29
+staff_to_AGV_handoff_assumption,J-20-12,202.0,778.0,1.0,678.6529410774194,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,33,13,203.0,751.0,27.018512172212592,31
+staff_to_AGV_handoff_assumption,J-20-13,186.0,778.0,1.0,639.2647057741935,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,33,11,183.0,751.0,27.16615541441225,33
+staff_to_AGV_handoff_assumption,J-21-11,168.0,720.0,1.0,594.9529410580645,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,33,10,173.0,751.0,31.400636936215164,34
+staff_to_AGV_handoff_assumption,J-21-12,152.0,720.0,1.0,555.5647057548388,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,33,8,153.0,751.0,31.016124838541646,36
+staff_to_AGV_handoff_assumption,J-21-13,136.0,720.0,1.0,516.1764704516129,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,33,6,133.0,751.0,31.144823004794873,38
+staff_to_AGV_handoff_assumption,J-22-11,168.0,778.0,1.0,594.9529410580645,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,33,10,173.0,751.0,27.459060435491963,34
+staff_to_AGV_handoff_assumption,J-22-12,152.0,778.0,1.0,555.5647057548388,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,33,8,153.0,751.0,27.018512172212592,36
+staff_to_AGV_handoff_assumption,J-22-13,136.0,778.0,1.0,516.1764704516129,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,33,6,133.0,751.0,27.16615541441225,38
+staff_to_AGV_handoff_assumption,J-23-11,118.0,720.0,1.0,471.8647057354839,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,33,5,123.0,751.0,31.400636936215164,39
+staff_to_AGV_handoff_assumption,J-23-12,102.0,720.0,1.0,432.47647043225805,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,33,3,103.0,751.0,31.016124838541646,41
+staff_to_AGV_handoff_assumption,J-23-13,86.0,720.0,1.0,393.0882351290322,727.2,,,,Storage_Location.csv; Layout_Z1.0.svg,33,1,83.0,751.0,31.144823004794873,43
+staff_to_AGV_handoff_assumption,J-24-11,118.0,778.0,1.0,471.8647057354839,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,33,5,123.0,751.0,27.459060435491963,39
+staff_to_AGV_handoff_assumption,J-24-12,102.0,778.0,1.0,432.47647043225805,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,33,3,103.0,751.0,27.018512172212592,41
+staff_to_AGV_handoff_assumption,J-24-13,86.0,778.0,1.0,393.0882351290322,685.4399999999999,,,,Storage_Location.csv; Layout_Z1.0.svg,33,1,83.0,751.0,27.16615541441225,43
+staff_to_AGV_handoff_assumption,K-13-11,368.0,810.0,1.0,1087.305882348387,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,39,32,393.0,811.0,25.019992006393608,18
+staff_to_AGV_handoff_assumption,K-13-12,352.0,810.0,1.0,1047.9176470451612,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,42,28,353.0,841.0,31.016124838541646,25
+staff_to_AGV_handoff_assumption,K-13-13,336.0,810.0,1.0,1008.5294117419355,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,42,26,333.0,841.0,31.144823004794873,27
+staff_to_AGV_handoff_assumption,K-15-11,318.0,810.0,1.0,964.2176470258064,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,42,25,323.0,841.0,31.400636936215164,28
+staff_to_AGV_handoff_assumption,K-15-12,302.0,810.0,1.0,924.8294117225806,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,42,23,303.0,841.0,31.016124838541646,30
+staff_to_AGV_handoff_assumption,K-15-13,286.0,810.0,1.0,885.4411764193549,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,42,21,283.0,841.0,31.144823004794873,32
+staff_to_AGV_handoff_assumption,K-17-11,268.0,810.0,1.0,841.1294117032257,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,42,20,273.0,841.0,31.400636936215164,33
+staff_to_AGV_handoff_assumption,K-17-12,252.0,810.0,1.0,801.7411764,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,42,18,253.0,841.0,31.016124838541646,35
+staff_to_AGV_handoff_assumption,K-17-13,236.0,810.0,1.0,762.3529410967742,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,42,16,233.0,841.0,31.144823004794873,37
+staff_to_AGV_handoff_assumption,K-19-11,218.0,810.0,1.0,718.0411763806452,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,42,15,223.0,841.0,31.400636936215164,38
+staff_to_AGV_handoff_assumption,K-19-12,202.0,810.0,1.0,678.6529410774194,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,42,13,203.0,841.0,31.016124838541646,40
+staff_to_AGV_handoff_assumption,K-19-13,186.0,810.0,1.0,639.2647057741935,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,42,11,183.0,841.0,31.144823004794873,42
+staff_to_AGV_handoff_assumption,K-21-11,168.0,810.0,1.0,594.9529410580645,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,42,10,173.0,841.0,31.400636936215164,43
+staff_to_AGV_handoff_assumption,K-21-12,152.0,810.0,1.0,555.5647057548388,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,42,8,153.0,841.0,31.016124838541646,45
+staff_to_AGV_handoff_assumption,K-21-13,136.0,810.0,1.0,516.1764704516129,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,42,6,133.0,841.0,31.144823004794873,47
+staff_to_AGV_handoff_assumption,K-23-11,118.0,810.0,1.0,471.8647057354839,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,42,5,123.0,841.0,31.400636936215164,48
+staff_to_AGV_handoff_assumption,K-23-12,102.0,810.0,1.0,432.47647043225805,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,42,3,103.0,841.0,31.016124838541646,50
+staff_to_AGV_handoff_assumption,K-23-13,86.0,810.0,1.0,393.0882351290322,662.4,,,,Storage_Location.csv; Layout_Z1.0.svg,42,1,83.0,841.0,31.144823004794873,52
+modeled_unloading_and_initial_staging_cell,A0,,,,,,,,,derived footprint around CC-08,21,33,403.0,631.0,,0
+modeled_unloading_and_initial_staging_cell,A1,,,,,,,,,derived footprint around CC-08,20,32,393.0,621.0,,1
+modeled_unloading_and_initial_staging_cell,A2,,,,,,,,,derived footprint around CC-08,20,33,403.0,621.0,,1
+modeled_unloading_and_initial_staging_cell,A3,,,,,,,,,derived footprint around CC-08,20,34,413.0,621.0,,1
+modeled_unloading_and_initial_staging_cell,A4,,,,,,,,,derived footprint around CC-08,21,32,393.0,631.0,,1
+modeled_unloading_and_initial_staging_cell,A5,,,,,,,,,derived footprint around CC-08,21,34,413.0,631.0,,1
+modeled_unloading_and_initial_staging_cell,A6,,,,,,,,,derived footprint around CC-08,22,32,393.0,641.0,,1
+modeled_unloading_and_initial_staging_cell,A7,,,,,,,,,derived footprint around CC-08,22,33,403.0,641.0,,1

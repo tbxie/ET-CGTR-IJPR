@@ -1,0 +1,46 @@
+﻿contrast,endpoint,metric,n_pairs,n_policy_clusters,difference,median,minimum,maximum,positive,zero,negative,low_policy_mean,high_policy_mean
+joint minus independent at h1,CFC,contrast_value,24,4,0.25,0.0,-1,1,7,16,1,0,0.5
+joint minus independent at h1,absorbing_deadlock,contrast_value,24,4,-0.20833333333333334,0.0,-1,1,1,17,6,-0.3333333333333333,0
+joint minus independent at h1,attempted_swaps_per_1000_active,contrast_value,24,4,15.6333375709184,0.0,-135.13513513513513,279.27927927927925,6,16,2,-17.469268409118033,71.35049789722892
+joint minus independent at h1,combined_p95_ms,contrast_value,24,4,2.26347875,1.2181425,-0.43500000000000005,5.7257050000000005,22,0,2,1.1037416666666664,3.1066325000000004
+joint minus independent at h1,commit_p95_ms,contrast_value,24,4,0.004592916666666584,0.00011000000000000072,-0.010189999999999966,0.10228499999999788,12,0,12,-0.0024291666666666615,0.01883083333333298
+joint minus independent at h1,groups_repaired,contrast_value,24,4,-29.5,-2.0,-445,1,1,10,13,-87.66666666666667,-4.166666666666667
+joint minus independent at h1,local_edge_tests,contrast_value,24,4,0,0.0,0,0,0,24,0,0,0
+joint minus independent at h1,mean_dispatch_wait_or_censor_ticks,contrast_value,24,4,0.0,0.0,0.0,0.0,0,24,0,0.0,0.0
+joint minus independent at h1,projection_fallbacks,contrast_value,24,4,0,0.0,0,0,0,24,0,0,0
+joint minus independent at h1,propagation_rejections,contrast_value,24,4,0.4583333333333333,0.0,-31,74,1,20,3,-5.166666666666667,11.5
+joint minus independent at h1,selector_p95_ms,contrast_value,24,4,2.2633795833333332,1.2175049999999998,-0.43789999999999996,5.721854999999998,22,0,2,1.105420833333333,3.106125
+joint minus independent at h1,throughput_transports_per_100_ticks,contrast_value,24,4,0.4861111111111111,0.0,-0.41666666666666674,2.5,9,13,2,0.20833333333333334,0.763888888888889
+joint minus independent at h1,timeout,contrast_value,24,4,-0.041666666666666664,0.0,-1,0,0,23,1,-0.16666666666666666,0
+joint minus independent at h1,transport_backlog,contrast_value,24,4,-1.1666666666666667,0.0,-6,1,2,13,9,-1.8333333333333333,-0.5
+joint minus independent at h1,transport_completion_ratio,contrast_value,24,4,0.171875,0.0,-0.25,0.75,9,13,2,0.10416666666666667,0.2708333333333333
+joint minus independent at h2,CFC,contrast_value,24,4,0.20833333333333334,0.0,-1,1,6,17,1,0,0.5
+joint minus independent at h2,absorbing_deadlock,contrast_value,24,4,-0.20833333333333334,0.0,-1,1,1,17,6,-0.5,0
+joint minus independent at h2,attempted_swaps_per_1000_active,contrast_value,24,4,6.123032246023363,0.0,-110.9228597099217,142.85714285714286,2,20,2,-18.48714328498695,23.80952380952381
+joint minus independent at h2,combined_p95_ms,contrast_value,24,4,2.2148568749999993,1.213969999999996,-0.9363000000000001,5.625349999999999,22,0,2,1.0536141666666654,2.8498041666666665
+joint minus independent at h2,commit_p95_ms,contrast_value,24,4,0.005051041666666571,0.0008199999999999995,-0.008625,0.11043999999999773,14,0,10,-7.416666666666971e-05,0.018407499999999622
+joint minus independent at h2,groups_repaired,contrast_value,24,4,-11.041666666666666,-1.5,-55,26,3,7,14,-23.833333333333332,1.1666666666666667
+joint minus independent at h2,local_edge_tests,contrast_value,24,4,0,0.0,0,0,0,24,0,0,0
+joint minus independent at h2,mean_dispatch_wait_or_censor_ticks,contrast_value,24,4,0.0,0.0,0.0,0.0,0,24,0,0.0,0.0
+joint minus independent at h2,projection_fallbacks,contrast_value,24,4,0,0.0,0,0,0,24,0,0,0
+joint minus independent at h2,propagation_rejections,contrast_value,24,4,3,0.0,-1,74,1,21,2,-0.16666666666666666,12.166666666666666
+joint minus independent at h2,selector_p95_ms,contrast_value,24,4,2.2135049999999996,1.2133549999999955,-0.9361999999999999,5.619439999999999,22,0,2,1.053013333333332,2.8491574999999996
+joint minus independent at h2,throughput_transports_per_100_ticks,contrast_value,24,4,0.4166666666666667,0.0,-0.8333333333333335,2.5,9,13,2,0.13888888888888887,0.625
+joint minus independent at h2,timeout,contrast_value,24,4,0,0.0,0,0,0,24,0,0,0
+joint minus independent at h2,transport_backlog,contrast_value,24,4,-1,0.0,-6,2,2,13,9,-1.5,-0.3333333333333333
+joint minus independent at h2,transport_completion_ratio,contrast_value,24,4,0.16145833333333334,0.0,-0.25,0.75,9,13,2,0.041666666666666664,0.2916666666666667
+paired scoring-lookahead interaction,CFC,contrast_value,24,4,-0.041666666666666664,0.0,-1,1,2,19,3,-0.16666666666666666,0.16666666666666666
+paired scoring-lookahead interaction,absorbing_deadlock,contrast_value,24,4,0,0.0,-1,1,3,18,3,-0.16666666666666666,0.16666666666666666
+paired scoring-lookahead interaction,attempted_swaps_per_1000_active,contrast_value,24,4,-9.510305324895038,0.0,-279.27927927927925,135.13513513513513,2,17,5,-52.18074943767232,25.279414753098965
+paired scoring-lookahead interaction,combined_p95_ms,contrast_value,24,4,-0.04862187500000068,-0.0058400000000009555,-0.831179999999998,0.8589249999999948,12,0,12,-0.2568283333333338,0.2605591666666652
+paired scoring-lookahead interaction,commit_p95_ms,contrast_value,24,4,0.00045812499999998735,0.00012500000000001052,-0.011099999999999999,0.012849999999999952,12,0,12,-0.0010300000000000194,0.003507499999999991
+paired scoring-lookahead interaction,groups_repaired,contrast_value,24,4,18.458333333333332,0.0,-42,417,10,6,8,-9.166666666666666,73.66666666666667
+paired scoring-lookahead interaction,local_edge_tests,contrast_value,24,4,0,0.0,0,0,0,24,0,0,0
+paired scoring-lookahead interaction,mean_dispatch_wait_or_censor_ticks,contrast_value,24,4,0.0,0.0,0.0,0.0,0,24,0,0.0,0.0
+paired scoring-lookahead interaction,projection_fallbacks,contrast_value,24,4,0,0.0,0,0,0,24,0,0,0
+paired scoring-lookahead interaction,propagation_rejections,contrast_value,24,4,2.5416666666666665,0.0,-1,31,3,20,1,-0.16666666666666666,5.166666666666667
+paired scoring-lookahead interaction,selector_p95_ms,contrast_value,24,4,-0.049874583333334,-0.006345000000000489,-0.8318549999999973,0.8536899999999958,12,0,12,-0.2569675000000004,0.2598041666666659
+paired scoring-lookahead interaction,throughput_transports_per_100_ticks,contrast_value,24,4,-0.06944444444444446,0.0,-1.2500000000000002,1.2499999999999998,4,15,5,-0.27777777777777773,0.41666666666666663
+paired scoring-lookahead interaction,timeout,contrast_value,24,4,0.041666666666666664,0.0,0,1,1,23,0,0,0.16666666666666666
+paired scoring-lookahead interaction,transport_backlog,contrast_value,24,4,0.16666666666666666,0.0,-3,3,5,15,4,-1,0.6666666666666666
+paired scoring-lookahead interaction,transport_completion_ratio,contrast_value,24,4,-0.010416666666666666,0.0,-0.375,0.5,4,15,5,-0.08333333333333333,0.16666666666666666

@@ -1,0 +1,3 @@
+﻿backbone,logged_replayed_frames,verified_frames,verified_active_decisions,M12_M16_actor_disagreements_on_same_state,grid_reencoding_aware_actor_disagreements,observed_grid_mask_mismatches,observed_grid_feature_mismatches,pose_quantization_error_p95_m
+IPPO-Local,1157,1157,3182,1539,0,0,0,0.2471006333225848
+MAPPO/Base,593,593,1468,779,0,0,0,0.20883187791927638

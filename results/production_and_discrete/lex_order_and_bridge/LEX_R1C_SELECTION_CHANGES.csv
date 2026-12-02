@@ -1,0 +1,4 @@
+﻿method_id,complete_pairs,shared_prefix_scored_groups,shared_prefix_changed_winners,shared_prefix_choice_fraction,prefix_pruned_groups,prefix_pruned_winner_changes,pairs_with_shared_prefix_pruning,pairs_with_changed_commit,pairs_with_same_selector_and_commit,all_visited_scored_groups,all_visited_changed_winners
+LEX_SWAP_1_2,48,40788,75,0.0018387761106207709,166,11,19,20,24,65109,7627
+LEX_SWAP_2_3_INERT,48,59982,0,0.0,388,0,28,0,48,59982,0
+LEX_SWAP_2_4_ACTIVE,48,4234,38,0.008974964572508267,285,5,18,38,10,53555,10756

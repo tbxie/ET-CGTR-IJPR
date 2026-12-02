@@ -1,0 +1,37 @@
+{
+    "schema":  "ETCGTRRosPositiveControllerConfigV11",
+    "status":  "CALIBRATION_CANDIDATE",
+    "controller":  {
+                       "control_dt_s":  0.05,
+                       "max_linear_mps":  0.22,
+                       "max_angular_radps":  1.2,
+                       "max_linear_accel_mps2":  0.45,
+                       "max_angular_accel_radps2":  2.5,
+                       "rotate_enter_rad":  0.25,
+                       "translate_enter_rad":  0.2,
+                       "heading_complete_rad":  0.12,
+                       "subgoal_enter_m":  0.08,
+                       "subgoal_exit_m":  0.12,
+                       "cardinal_complete_m":  0.06,
+                       "diagonal_complete_m":  0.08,
+                       "settle_time_s":  0.15,
+                       "stay_hold_s":  0.5,
+                       "safety_blocked_s":  0.75,
+                       "pose_stale_s":  0.2,
+                       "k_linear":  0.8,
+                       "k_angular":  1.8,
+                       "timeout_min_s":  4.0,
+                       "timeout_max_s":  8.0
+                   },
+    "safety_filter":  {
+                          "margin_m":  0.03,
+                          "prediction_horizon_s":  0.25,
+                          "braking_deceleration_mps2":  0.65,
+                          "angular_braking_deceleration_radps2":  2.5,
+                          "sample_dt_s":  0.025
+                      },
+    "real_time_factor":  0.5,
+    "real_time_update_rate":  250,
+    "version_control":  "NOT_APPLICABLE_NO_GIT",
+    "config_sha256":  "3e994914aed17122824d3cf02f14cf7d6a691339934b1004d76fbdae47ad70d5"
+}

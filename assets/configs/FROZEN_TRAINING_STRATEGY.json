@@ -1,0 +1,139 @@
+{
+  "status": "FROZEN",
+  "selected_strategy": "curriculum",
+  "selection_split": "development_only",
+  "confirmation_accessed": 0,
+  "ranking_order": [
+    "worst_backbone_net_recovery",
+    "mean_net_recovery",
+    "worst_backbone_CFC",
+    "deadlock",
+    "throughput",
+    "makespan",
+    "latency"
+  ],
+  "checkpoint_selection": "final_update_not_test_selected",
+  "checkpoints": [
+    {
+      "backbone": "IPPO-Local",
+      "training_seed": 1001,
+      "checkpoint": "assets/weights/training_aware/IPPO-Local_seed1001.npz",
+      "checkpoint_sha256": "58aef2d356f8285e676e8a30a07d93cb4870a09204f37bb8f128e7047285afeb"
+    },
+    {
+      "backbone": "IPPO-Local",
+      "training_seed": 1002,
+      "checkpoint": "assets/weights/training_aware/IPPO-Local_seed1002.npz",
+      "checkpoint_sha256": "65f8ed0f28033ea3fc886c09958ffb8c34a8d77243de26653483a1d9b9ba7011"
+    },
+    {
+      "backbone": "IPPO-Local",
+      "training_seed": 1003,
+      "checkpoint": "assets/weights/training_aware/IPPO-Local_seed1003.npz",
+      "checkpoint_sha256": "ce1d682e6aadabfbb4bc0f4127f51ac3462d75e9df7e59e4dc2322ebdf5dfbc0"
+    },
+    {
+      "backbone": "IPPO-Local",
+      "training_seed": 1004,
+      "checkpoint": "assets/weights/training_aware/IPPO-Local_seed1004.npz",
+      "checkpoint_sha256": "338bb7a3907439e31deb8dda1519566d38a64366f2d52940005bb7dfd5b0f27f"
+    },
+    {
+      "backbone": "IPPO-Local",
+      "training_seed": 1005,
+      "checkpoint": "assets/weights/training_aware/IPPO-Local_seed1005.npz",
+      "checkpoint_sha256": "681ec8c16bfc39927cd3b966e98b3d62a3e82f5ed356059088bef680e5fb7d77"
+    },
+    {
+      "backbone": "IPPO-Local",
+      "training_seed": 1006,
+      "checkpoint": "assets/weights/training_aware/IPPO-Local_seed1006.npz",
+      "checkpoint_sha256": "fba9b4260eacc6a7b1852730bbcb877acd8beaf07ab37a47c1760689d40ec085"
+    },
+    {
+      "backbone": "IPPO-Local",
+      "training_seed": 1007,
+      "checkpoint": "assets/weights/training_aware/IPPO-Local_seed1007.npz",
+      "checkpoint_sha256": "e5e029a326ababa33d1e8b7d2636534e58f674cb0d2bd9ee72d1d908ef6cb6ff"
+    },
+    {
+      "backbone": "IPPO-Local",
+      "training_seed": 1008,
+      "checkpoint": "assets/weights/training_aware/IPPO-Local_seed1008.npz",
+      "checkpoint_sha256": "865835017c6ff3200de57350ccc20f0f03af507e92d1b015b90f50e5ff55acb9"
+    },
+    {
+      "backbone": "IPPO-Local",
+      "training_seed": 1009,
+      "checkpoint": "assets/weights/training_aware/IPPO-Local_seed1009.npz",
+      "checkpoint_sha256": "0035db00b0ff13529c4b82f13a8b7db2eb3415eb301f5ea22b8d4e9e475ad7e7"
+    },
+    {
+      "backbone": "IPPO-Local",
+      "training_seed": 1010,
+      "checkpoint": "assets/weights/training_aware/IPPO-Local_seed1010.npz",
+      "checkpoint_sha256": "161dc3cf18591634c9041d8b3f8d161a23840b3716c4f2422e989fc587cd706a"
+    },
+    {
+      "backbone": "MAPPO/Base",
+      "training_seed": 1001,
+      "checkpoint": "assets/weights/training_aware/MAPPO-Base_seed1001.npz",
+      "checkpoint_sha256": "7a51ab83e5fff5a8a7f93fd6d9094f391920d1db6814202c70aaf9ec160f6ae5"
+    },
+    {
+      "backbone": "MAPPO/Base",
+      "training_seed": 1002,
+      "checkpoint": "assets/weights/training_aware/MAPPO-Base_seed1002.npz",
+      "checkpoint_sha256": "1e3999a61d4e969a60c1dabfdb84e3fdca028a780771bf9435286cb45dc03826"
+    },
+    {
+      "backbone": "MAPPO/Base",
+      "training_seed": 1003,
+      "checkpoint": "assets/weights/training_aware/MAPPO-Base_seed1003.npz",
+      "checkpoint_sha256": "bc5210cf01e4b23be4aa61cf9daa0545ab10ee2b140b990dab7be7591ec72420"
+    },
+    {
+      "backbone": "MAPPO/Base",
+      "training_seed": 1004,
+      "checkpoint": "assets/weights/training_aware/MAPPO-Base_seed1004.npz",
+      "checkpoint_sha256": "fbe79d7754c226f71145ec553e76f498f16b2fe2317e845fdff51378b2cc63f7"
+    },
+    {
+      "backbone": "MAPPO/Base",
+      "training_seed": 1005,
+      "checkpoint": "assets/weights/training_aware/MAPPO-Base_seed1005.npz",
+      "checkpoint_sha256": "8eeff8103798bc6e803cf90e048d4c8976c9de50ccced186e22eeb1b5b4b9c3f"
+    },
+    {
+      "backbone": "MAPPO/Base",
+      "training_seed": 1006,
+      "checkpoint": "assets/weights/training_aware/MAPPO-Base_seed1006.npz",
+      "checkpoint_sha256": "b3b4e552fcff0fef7747ac5293b17b6877b298a6412256cd04f2dcea248ed8e9"
+    },
+    {
+      "backbone": "MAPPO/Base",
+      "training_seed": 1007,
+      "checkpoint": "assets/weights/training_aware/MAPPO-Base_seed1007.npz",
+      "checkpoint_sha256": "eb8ad99368c66c7802866ef326c0753502e9ec2df31c3290c7f2e98772d8d60c"
+    },
+    {
+      "backbone": "MAPPO/Base",
+      "training_seed": 1008,
+      "checkpoint": "assets/weights/training_aware/MAPPO-Base_seed1008.npz",
+      "checkpoint_sha256": "ea295f13eb7a02dccfba9ded0b243a6256f235020b0b4ede737bf2b61b36355d"
+    },
+    {
+      "backbone": "MAPPO/Base",
+      "training_seed": 1009,
+      "checkpoint": "assets/weights/training_aware/MAPPO-Base_seed1009.npz",
+      "checkpoint_sha256": "685ef562898617b9773301ced8161fa8e288498fad5df6ecad12b0cb9c634239"
+    },
+    {
+      "backbone": "MAPPO/Base",
+      "training_seed": 1010,
+      "checkpoint": "assets/weights/training_aware/MAPPO-Base_seed1010.npz",
+      "checkpoint_sha256": "c2915af21345db77a3acfcdd43739c435b3f2d1f440a1f55ac4e297311a983a4"
+    }
+  ],
+  "version_control": "NOT_APPLICABLE_NO_GIT"
+}
